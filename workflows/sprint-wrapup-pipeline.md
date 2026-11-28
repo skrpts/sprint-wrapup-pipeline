@@ -66,6 +66,10 @@ execution:
     context:
       target_format: "markdown"
     output: { name: "formatted_report", type: "text" }
+    bindings:
+      source_content:
+        from_step: "Structured Data Extraction"
+        field: output
   - skill: "sprint-retro-summariser"
     prompt: "sprint-retro-summary"
     step_type: "synthesis"
